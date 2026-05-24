@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bibliothèque</string>
+    <string name="titre_ecran">Ma Bibliothèque</string>
+    <string name="recherche_hint">Rechercher un titre...</string>
+    <string name="liste_vide">Aucun livre pour l\'instant.\nAppuyez sur + pour en ajouter un !</string>
+    <string name="ajouter_livre">Ajouter un livre</string>
+    <string name="modifier_livre">Modifier le livre</string>
+    <string name="enregistrer">Enregistrer</string>
+    <string name="titre_hint">Titre du livre</string>
+    <string name="auteur_hint">Auteur</string>
+    <string name="isbn_hint">ISBN</string>
+    <string name="annee_hint">Année de publication</string>
+    <string name="disponible_label">Livre disponible</string>
+    <string name="modifier_bouton">Modifier ce livre</string>
+    <string name="livre_ajoute">Livre ajouté !</string>
+    <string name="livre_modifie">Livre modifié !</string>
+    <string name="livre_supprime">Livre supprimé !</string>
+    <string name="disponible">Disponible</string>
+    <string name="indisponible">Indisponible</string>
+    <string name="titre_obligatoire">Le titre est obligatoire</string>
+    <string name="auteur_obligatoire">L\'auteur est obligatoire</string>
+    <string name="isbn_invalide">L\'ISBN doit contenir au moins 10 caractères</string>
+    <string name="annee_invalide">Année invalide (entre 1000 et %d)</string>
+    <string name="confirmer_suppression">Voulez-vous vraiment supprimer \"%s\" ?</string>
+    <string name="supprimer">Supprimer</string>
+    <string name="annuler">Annuler</string>
+</resources>
